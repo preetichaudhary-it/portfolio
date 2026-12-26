@@ -1,11 +1,13 @@
 import Navbar from "./components/Navbar";
+import Hero from "./components/Hero";
 
-const sections = ['home', 'about', 'skills', 'projects', 'contact'];
+const sections = ['about', 'skills', 'projects', 'contact'];
 
 function App() {
   return (
-    <div className="min-h-screen bg-white text-slate-900 dark:bg-slate-950">
+    <div className="min-h-screen bg-white text-slate-900 dark:bg-slate-950 dark:text-white">
       <Navbar />
+      <Hero />
 
       {/* temporary sections */}
       {sections.map((id) => (
