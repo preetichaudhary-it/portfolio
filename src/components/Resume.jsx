@@ -1,3 +1,5 @@
+import { FiDownload } from "react-icons/fi";
+
 function Resume() {
   return (
     <section className="mx-auto max-w-6xl px-4 py-10 sm:px-6">
@@ -6,7 +8,8 @@ function Resume() {
                 <h2 className="text-3xl font-bold">Download My Resume</h2>
                 <p className="mt-2">My education, skills and projects in one place.</p>
             </div>
-            <a href="/resume.pdf" download className="rounded-lg bg-white px-6 py-3 font-semibold text-purple-600">
+            <a href="/resume.pdf" download className="inline-flex items-center gap-2 rounded-lg bg-white px-6 py-3 font-semibold text-purple-600">
+                <FiDownload className="h-7 w-7" />
                 Download Resume
             </a>
         </div>
