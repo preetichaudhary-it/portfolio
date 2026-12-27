@@ -1,8 +1,9 @@
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import About from "./components/About";
+import Skills from "./components/Skills";
 
-const sections = ['skills', 'projects', 'contact'];
+const sections = ['projects', 'contact'];
 
 function App() {
   return (
@@ -10,6 +11,7 @@ function App() {
       <Navbar />
       <Hero />
       <About />
+      <Skills />
 
       {/* temporary sections */}
       {sections.map((id) => (
