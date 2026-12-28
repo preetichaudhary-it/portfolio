@@ -4,6 +4,7 @@ import About from "./components/About";
 import Skills from "./components/Skills";
 import Projects from "./components/Projects";
 import Resume from "./components/Resume";
+import Footer from "./components/Footer";
 
 const sections = ['contact'];
 
@@ -23,6 +24,8 @@ function App() {
           <h2 className="text-3xl font-bold capitalize">{id} section</h2>
         </section>
       ))}
+
+      <Footer />
     </div>
   )
 }
