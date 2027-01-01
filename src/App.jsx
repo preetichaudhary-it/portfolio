@@ -5,8 +5,7 @@ import Skills from "./components/Skills";
 import Projects from "./components/Projects";
 import Resume from "./components/Resume";
 import Footer from "./components/Footer";
-
-const sections = ['contact'];
+import Contact from "./components/Contact";
 
 function App() {
   return (
@@ -17,14 +16,7 @@ function App() {
       <Skills />
       <Projects />
       <Resume />
-
-      {/* temporary sections */}
-      {sections.map((id) => (
-        <section key={id} id={id} className="flex min-h-screen scroll-mt-20 items-center justify-center">
-          <h2 className="text-3xl font-bold capitalize">{id} section</h2>
-        </section>
-      ))}
-
+      <Contact />
       <Footer />
     </div>
   )
