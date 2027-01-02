@@ -6,7 +6,7 @@ A simple, responsive personal portfolio website built with React and Tailwind CS
 ![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white)
 
-**Live Demo:** _coming soon_
+**Live Demo:** [View my portfolio](https://preeti-chaudhary-portfolio.vercel.app)
 
 ![Portfolio preview](public/preview.png)
 

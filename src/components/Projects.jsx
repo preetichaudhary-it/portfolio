@@ -7,7 +7,7 @@ const projects = [
         description: 'A responsive developer portfolio, featuring categorized tech stacks, project showcases, and seamless dark/light mode switching.',
         tags: ['React', 'Tailwind CSS'],
         github: 'https://github.com/preetichaudhary-it/portfolio',
-        demo: 'https://github.com/preetichaudhary-it/portfolio',
+        demo: 'https://preeti-chaudhary-portfolio.vercel.app',
     },
     {
         title: 'BlogHub - Multiuser Blogging Web Application',
